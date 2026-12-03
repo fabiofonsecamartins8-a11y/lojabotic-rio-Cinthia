@@ -1,0 +1,44 @@
+[
+  {
+    "id": "cb001",
+    "name": "Combo Presente Especial",
+    "category": "Presentes",
+    "description": "Sugestão de presente para surpreender em qualquer ocasião. Confirme disponibilidade com a revendedora.",
+    "price": 129.9
+  },
+  {
+    "id": "cb002",
+    "name": "Kit Cuidados Diários",
+    "category": "Cuidados",
+    "description": "Uma seleção demonstrativa para sua rotina de autocuidado.",
+    "price": 89.9
+  },
+  {
+    "id": "cb003",
+    "name": "Fragrância Feminina",
+    "category": "Perfumaria",
+    "description": "Produto demonstrativo. Substitua por nome, descrição e preço reais.",
+    "price": 159.9
+  },
+  {
+    "id": "cb004",
+    "name": "Hidratante Corporal",
+    "category": "Cuidados",
+    "description": "Produto demonstrativo. Consulte disponibilidade e fragrância.",
+    "price": 59.9
+  },
+  {
+    "id": "cb005",
+    "name": "Presente Delicado",
+    "category": "Presentes",
+    "description": "Uma ideia de presente para demonstrar carinho.",
+    "price": 74.9
+  },
+  {
+    "id": "cb006",
+    "name": "Fragrância Masculina",
+    "category": "Perfumaria",
+    "description": "Produto demonstrativo. Substitua por item disponível no catálogo.",
+    "price": 169.9
+  }
+]
